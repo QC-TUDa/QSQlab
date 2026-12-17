@@ -560,9 +560,14 @@ per call or per instance:
 ## Notebooks
 
 The `notebooks/` folder (outside `src/`) contains runnable examples of the full workflow,
-including how to configure noisy simulations with `NoisyAerSimulator` and feed the results through
-`BenchmarkSequencer` and `PostProcessing`. Start here if you'd rather learn by example than by
+including how to configure noisy simulations with `NoisyAerSimulator` execute sequences with
+`BenchmarkSequencer` and finally feed the results through `PostProcessing`. Start here if you'd rather learn by example than by
 reading the API reference above.
+
+  - [`NoisyAerSimulator` guide](./notebooks/noisy_aer_sim_example.ipynb)
+  - [`BenchmarkSequencer` guide](./notebooks/sequencer_example.ipynb)
+  - [`PostProcessing` guide](./notebooks/post_processing_example_commented.ipynb)
+  - [QSQ simulation example](./notebooks/qsq_simulation_example.ipynb)
 
 ## Testing
 
