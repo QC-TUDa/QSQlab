@@ -566,7 +566,7 @@ reading the API reference above.
 
   - [`NoisyAerSimulator` guide](./notebooks/noisy_aer_sim_example.ipynb)
   - [`BenchmarkSequencer` guide](./notebooks/sequencer_example.ipynb)
-  - [`PostProcessing` guide](./notebooks/post_processing_example_commented.ipynb)
+  - [`PostProcessing` guide](./notebooks/post_processing_example.ipynb)
   - [QSQ simulation example](./notebooks/qsq_simulation_example.ipynb)
 
 ## Testing
